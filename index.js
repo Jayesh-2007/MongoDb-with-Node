@@ -39,10 +39,46 @@ const User = mongoose.model("User", userSchema);
 //     console.log("Users inserted successfully");
 // })
 
-User.findById('69985617c95802779c644d73')
+// User.findById("69985617c95802779c644d73")
+//   .then((res) => {
+//     console.log("Users found:", res);
+//   })
+//   .catch((err) => {
+//     console.error("Error finding users:", err);
+//   });
+
+// User.findByIdAndUpdate(
+//   "69985617c95802779c644d73",
+//   { name: "Peter Updated" },
+//   { new: true },
+// )
+//   .then((res) => {
+//     console.log("User updated successfully", res);
+//   })
+//   .catch((err) => {
+//     console.error("Error updating user:", err);
+//   });
+
+// User.deleteOne({ name: "john" })
+//   .then((res) => {
+//     console.log("User deleted successfully", res);
+//   })
+//   .catch((err) => {
+//     console.error("Error deleting user:", err);
+//   });
+
+// User.findByIdAndDelete("699854c7c5f43dd061cd90c2")
+//   .then((res) => {
+//     console.log("User deleted successfully", res);
+//   })
+//   .catch((err) => {
+//     console.error("Error deleting user:", err);
+//   });
+
+User.findOneAndDelete({ name: "jane" })
   .then((res) => {
-    console.log("Users found:", res);
+    console.log("User deleted successfully", res);
   })
   .catch((err) => {
-    console.error("Error finding users:", err);
+    console.error("Error deleting user:", err);
   });
